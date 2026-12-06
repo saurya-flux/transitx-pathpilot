@@ -1,2 +1,2 @@
 # transitx-pathpilot
-Smart multimodal journey across Kolkata.
+Smart multimodal journey platform across Kolkata.
